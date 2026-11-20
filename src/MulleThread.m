@@ -47,7 +47,7 @@ typedef NS_ENUM( NSUInteger, MulleThreadState)
 };
 
 
-#define MAIN_DEBUG
+// #define MAIN_DEBUG
 
 @implementation MulleThread
 
