@@ -67,7 +67,7 @@ or `-cancelWhenIdle` before.
 
 ## Add
 
-Use [mulle-sde](//github.com/mulle-sde) to add MulleThread to your project:
+Use [mulle-sde](https://mulle-sde.github.io/) to add MulleThread to your project:
 
 ``` sh
 mulle-sde add github:MulleFoundation/MulleThread
@@ -75,7 +75,7 @@ mulle-sde add github:MulleFoundation/MulleThread
 
 ## Install
 
-Use [mulle-sde](//github.com/mulle-sde) to build and install MulleThread and all dependencies:
+Use [mulle-sde](https://mulle-sde.github.io/) to build and install MulleThread and all dependencies:
 
 ``` sh
 mulle-sde install --prefix /usr/local \
