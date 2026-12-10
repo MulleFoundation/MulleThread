@@ -10,6 +10,7 @@
       repo="MulleThread";
       homepage="https://github.com/MulleFoundation/MulleThread";
       license="BSD-3-Clause";
+      version="0.2.6";
    };
    dependencies =
    (

@@ -1,3 +1,13 @@
+### 0.2.6
+
+
+
+* Point the mulle-sde references in the Add and Install sections to https://mulle-sde.github.io/
+
+
+
+* MulleThread no longer emits its `MAIN_DEBUG` diagnostic output
+
 ### 0.2.5
 
 Various small improvements

@@ -38,7 +38,7 @@
 # endif
 #endif
 
-#define MULLE_THREAD_VERSION   ((0UL << 20) | (2 << 8) | 5)
+#define MULLE_THREAD_VERSION   ((0UL << 20) | (2 << 8) | 6)
 
 
 #import "import.h"
