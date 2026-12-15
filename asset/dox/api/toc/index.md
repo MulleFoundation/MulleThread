@@ -426,6 +426,6 @@ This document was regenerated from the public header `src/MulleThread.h`
 the tests in `test/20-thread`, and `README.md`. The existing `index.md` was
 committed in `241d7ba` (2026-09-04) together with the test rework. Since then
 the only source changes are a version bump of `MULLE_THREAD_VERSION` to `2.6`
-and of the minimum `MulleObjC` version to `31.0`; there are no public API
+and of the minimum `MulleObjC` version to `32.0`; there are no public API
 changes. The previous document was rewritten to use verbatim signatures and
 correct API details.
