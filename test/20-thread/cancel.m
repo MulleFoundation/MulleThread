@@ -30,9 +30,16 @@ int   main( int argc, const char * argv[])
    thread = [MulleThread mulleThreadWithTarget:foo
                                       selector:@selector( runServer:)
                                         object:nil];
-   [thread start];
+   //
+   // Use -mulleStart, not -start: MulleThread needs the joinable variant, so
+   // -mulleJoin can wait for the thread to finish. With -start the thread is
+   // detached, main may exit before the thread has torn down its stack and
+   // TLS, and valgrind then reports the thread's TLS block as "possibly lost".
+   //
+   [thread mulleStart];
    [thread cancel];
    [thread nudge];  // need to nudge, so thread will notice the cancel
+   [thread mulleJoin];
 
    return( 0);
 }
